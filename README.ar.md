@@ -54,10 +54,10 @@
 </tr>
 <tr>
 <td align="left" valign="top" width="50%">
-<a href="https://datavista.studio/academy/"><img src="https://datavista.studio/assets/portfolio-20261122/cards/satr-academy.jpg" alt="SATR ACADEMY project illustration" width="600" /></a>
+<a href="https://academy.datavista.studio/"><img src="https://datavista.studio/assets/portfolio-20261122/cards/satr-academy.jpg" alt="SATR ACADEMY project illustration" width="600" /></a>
 <p><strong>SATR ACADEMY</strong> · كتالوج عام<br/>
 الدورات والمدربون ومسارات التعلم.<br/>
-<a href="https://datavista.studio/academy/">رابط المشروع</a></p>
+<a href="https://academy.datavista.studio/">رابط المشروع</a></p>
 </td>
 <td align="left" valign="top" width="50%">
 <a href="https://datavista.studio/ebook/"><img src="https://datavista.studio/assets/portfolio-20261122/cards/ebook.jpg" alt="EBOOK LIBRARY project illustration" width="600" /></a>

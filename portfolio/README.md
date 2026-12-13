@@ -41,10 +41,10 @@ Broadcast multiview and controlled recording.<br/>
 <a href="https://datavista.studio/cr/">Project link</a></p>
 </td>
 <td align="left" valign="top" width="50%">
-<a href="https://datavista.studio/academy/"><img src="https://datavista.studio/assets/portfolio-20261122/cards/satr-academy.jpg" alt="SATR ACADEMY project illustration" width="600" /></a>
+<a href="https://academy.datavista.studio/"><img src="https://datavista.studio/assets/portfolio-20261122/cards/satr-academy.jpg" alt="SATR ACADEMY project illustration" width="600" /></a>
 <p><strong>SATR ACADEMY</strong> · Public catalogue<br/>
 Courses, instructors and education workflows.<br/>
-<a href="https://datavista.studio/academy/">Project link</a></p>
+<a href="https://academy.datavista.studio/">Project link</a></p>
 </td>
 </tr>
 <tr>
