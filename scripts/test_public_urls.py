@@ -36,6 +36,7 @@ class ApprovedOriginTests(unittest.TestCase):
         for url in (
             "https://datavista.studio/newsroom/",
             "https://datavista.studio:443/insights/",
+            "https://academy.datavista.studio/",
             "https://dvnews.datavista.studio/dvwp/",
             "https://market.961.menu/",
             "https://961.menu/",
@@ -49,6 +50,7 @@ class ApprovedOriginTests(unittest.TestCase):
             "http://datavista.studio/",
             "https://evil.example.com/",
             "https://datavista.studio.evil.example.com/",
+            "https://academy.datavista.studio.evil.example.com/",
             "https://127.0.0.1/",
             "https://localhost/",
             "https://datavista.studio:444/",
